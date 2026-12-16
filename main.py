@@ -21,18 +21,15 @@ datos_operativos = {
 
 for d_e in datos_establecimiento:
     print(f"{d_e.capitalize():<40}{str(datos_establecimiento[d_e])}")
-    
+
 for d_o in datos_operativos:
     print(f"{d_o.capitalize():<40}{str(datos_operativos[d_o])}")
-
+print("")
 def menu_principal():
     while True:
-
-        console.clear()
-
         console.print(Panel(
             "[bold yellow]SIMULADOR DE SUPERMERCADO[/bold yellow]\n",
-            f"Administración del establecimiento",
+            title="Administración del establecimiento",
             expand=False
             )
         )
