@@ -1,11 +1,10 @@
 from variables import *
+import rich
+import questionary
 
-print("Bienvenido a simulador de supermercado.")
-nombre_propietario = input("\nIngrese un nombre para el propietario: ")
 nombre_establecimiento = input("Ingrese un nombre para el supermercado: ");print("")
 
 datos_establecimiento = {
-    "Nombre propietario" : nombre_propietario,
     "Nombre de propiedad" : nombre_establecimiento,
     "Reputación" : reputacion_establecimiento_categorias["Reputacion"][0], #10/100
     "Tamaño" : "Pequeño",
